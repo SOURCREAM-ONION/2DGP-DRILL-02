@@ -17,7 +17,7 @@ while True:
         x = x + 2
         delay(0.01)
 
-    while (y < 500):
+    while (y < 510):
         clear_canvas_now()
         grass.draw_now(400, 30)
         character.draw_now(x, y + 50)
@@ -38,7 +38,7 @@ while True:
         y = y - 2
         delay(0.01)
 
-    while (x <400):
+    while (x < 400):
         clear_canvas_now()
         grass.draw_now(400, 30)
         character.draw_now(x, 90)
@@ -46,7 +46,7 @@ while True:
         delay(0.01)
 
 
-    for angle in range(0, 270, 2):
+    for angle in range(-50, 270, 2):
         clear_canvas_now()
         grass.draw_now(400, 30)
         character.draw_now(x, y)
